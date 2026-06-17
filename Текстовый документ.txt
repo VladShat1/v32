@@ -1,0 +1,15 @@
+cd C:\
+
+git init
+
+git add .
+
+git status
+
+git commit -m "Initial commit: Мир Игрушек v1.0"
+
+git remote add origin https://github.com/.../.git
+
+git branch -M main
+
+git push -u origin main
